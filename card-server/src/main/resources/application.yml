@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: card-server
+
+  config:
+    import: optional:file:../.env[.properties]
+
+  datasource:
+    url: jdbc:mysql://127.0.0.1:3311/${CARD_DB_NAME}
+    username: ${CARD_DB_USER}
+    password: ${CARD_DB_PASSWORD}
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+
+    open-in-view: false
+
+server:
+  port: 8081
+  address: 127.0.0.1

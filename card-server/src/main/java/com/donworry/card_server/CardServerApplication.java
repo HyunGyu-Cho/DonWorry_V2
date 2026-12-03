@@ -1,4 +1,4 @@
-package com.doworry.card_server;
+package com.donworry.card_server;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
